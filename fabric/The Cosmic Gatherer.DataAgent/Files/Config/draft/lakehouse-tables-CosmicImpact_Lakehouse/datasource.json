@@ -1,0 +1,255 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/dataAgent/definition/dataSource/1.0.0/schema.json",
+  "artifactId": "442c10e9-f585-8f4f-4be7-d704114e48ff",
+  "workspaceId": "00000000-0000-0000-0000-000000000000",
+  "dataSourceInstructions": null,
+  "displayName": "CosmicImpact_Lakehouse",
+  "type": "lakehouse_tables",
+  "userDescription": null,
+  "metadata": null,
+  "elements": [
+    {
+      "id": "1fda841f-987e-4954-8d8a-1ec8cd2bb6e6",
+      "is_selected": false,
+      "display_name": "Schemas",
+      "type": "schema_grouping",
+      "description": null,
+      "children": [
+        {
+          "id": "64037298-8220-4747-bc70-0e055c1ba90b",
+          "is_selected": false,
+          "display_name": "dbo",
+          "type": "lakehouse_tables.schema",
+          "description": null,
+          "children": [
+            {
+              "id": "0ced90f7-fa58-4b3e-95c2-627a24bb61a4",
+              "is_selected": false,
+              "display_name": "Tables",
+              "type": "table_grouping",
+              "description": null,
+              "children": [
+                {
+                  "id": "de9df87b-c1cb-43f6-979f-f8118746b908",
+                  "is_selected": false,
+                  "display_name": "silver_fireballs",
+                  "type": "lakehouse_tables.table",
+                  "description": null,
+                  "children": [
+                    {
+                      "id": "13ba444a-d699-45da-9580-7afc24493a5d",
+                      "is_selected": true,
+                      "display_name": "energy",
+                      "type": "lakehouse_tables.column",
+                      "data_type": "float",
+                      "description": null,
+                      "children": []
+                    },
+                    {
+                      "id": "e1b82966-d3a7-464f-8426-54f3ebc7d896",
+                      "is_selected": true,
+                      "display_name": "impact_e",
+                      "type": "lakehouse_tables.column",
+                      "data_type": "float",
+                      "description": null,
+                      "children": []
+                    },
+                    {
+                      "id": "ee8936ea-f898-45f9-83d2-bf1159b52fdd",
+                      "is_selected": true,
+                      "display_name": "lat",
+                      "type": "lakehouse_tables.column",
+                      "data_type": "float",
+                      "description": null,
+                      "children": []
+                    },
+                    {
+                      "id": "c95d40ed-05db-493f-998d-1431292ff751",
+                      "is_selected": true,
+                      "display_name": "lat_dir",
+                      "type": "lakehouse_tables.column",
+                      "data_type": "varchar",
+                      "description": null,
+                      "children": []
+                    },
+                    {
+                      "id": "76970cb8-65ca-4529-9e29-7cd95bf114fa",
+                      "is_selected": true,
+                      "display_name": "lon",
+                      "type": "lakehouse_tables.column",
+                      "data_type": "float",
+                      "description": null,
+                      "children": []
+                    },
+                    {
+                      "id": "eb7d06f0-59bb-42ed-bd88-8d4f43b863bb",
+                      "is_selected": true,
+                      "display_name": "lon_dir",
+                      "type": "lakehouse_tables.column",
+                      "data_type": "varchar",
+                      "description": null,
+                      "children": []
+                    },
+                    {
+                      "id": "ae031a2b-6913-482c-9d75-a9e709f02378",
+                      "is_selected": true,
+                      "display_name": "alt",
+                      "type": "lakehouse_tables.column",
+                      "data_type": "float",
+                      "description": null,
+                      "children": []
+                    },
+                    {
+                      "id": "29e70bd1-e5be-46b2-91fb-af12054cf486",
+                      "is_selected": true,
+                      "display_name": "vel",
+                      "type": "lakehouse_tables.column",
+                      "data_type": "float",
+                      "description": null,
+                      "children": []
+                    },
+                    {
+                      "id": "79bbdc2e-322a-4f91-a068-30516e521d28",
+                      "is_selected": true,
+                      "display_name": "lat_signed",
+                      "type": "lakehouse_tables.column",
+                      "data_type": "float",
+                      "description": null,
+                      "children": []
+                    },
+                    {
+                      "id": "282aa6b7-6ed1-44c4-8bb4-bd5b5434226a",
+                      "is_selected": true,
+                      "display_name": "lon_signed",
+                      "type": "lakehouse_tables.column",
+                      "data_type": "float",
+                      "description": null,
+                      "children": []
+                    },
+                    {
+                      "id": "4f37f9ce-9cfb-481e-be4b-cf96952e001c",
+                      "is_selected": true,
+                      "display_name": "date",
+                      "type": "lakehouse_tables.column",
+                      "data_type": "datetime2",
+                      "description": null,
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "id": "c5e71993-e1bf-417a-b3c1-82703c419ec9",
+                  "is_selected": true,
+                  "display_name": "gold_fireballs",
+                  "type": "lakehouse_tables.table",
+                  "description": null,
+                  "children": [
+                    {
+                      "id": "d29eacd8-b59f-46d9-bdbe-c8e917b0d2ff",
+                      "is_selected": true,
+                      "display_name": "date",
+                      "type": "lakehouse_tables.column",
+                      "data_type": "datetime2",
+                      "description": null,
+                      "children": []
+                    },
+                    {
+                      "id": "bd3be3da-92fc-4dfd-98d5-b8fbf94af664",
+                      "is_selected": true,
+                      "display_name": "radiated_energy",
+                      "type": "lakehouse_tables.column",
+                      "data_type": "float",
+                      "description": null,
+                      "children": []
+                    },
+                    {
+                      "id": "bbbce549-a5b2-4eeb-b1d2-9ec49d776d61",
+                      "is_selected": true,
+                      "display_name": "impact_energy_kt",
+                      "type": "lakehouse_tables.column",
+                      "data_type": "float",
+                      "description": null,
+                      "children": []
+                    },
+                    {
+                      "id": "5e547d29-dae8-4010-86d0-ee437e5d1c68",
+                      "is_selected": true,
+                      "display_name": "altitude_km",
+                      "type": "lakehouse_tables.column",
+                      "data_type": "float",
+                      "description": null,
+                      "children": []
+                    },
+                    {
+                      "id": "4e677964-7c05-4e69-9648-0bdaf0d3d8b8",
+                      "is_selected": true,
+                      "display_name": "velocity_km_s",
+                      "type": "lakehouse_tables.column",
+                      "data_type": "float",
+                      "description": null,
+                      "children": []
+                    },
+                    {
+                      "id": "3b0e71c6-747c-4d76-8010-c0e0644cd43a",
+                      "is_selected": true,
+                      "display_name": "latitude",
+                      "type": "lakehouse_tables.column",
+                      "data_type": "float",
+                      "description": null,
+                      "children": []
+                    },
+                    {
+                      "id": "7685a05b-3d30-4880-adf6-b9dea075822b",
+                      "is_selected": true,
+                      "display_name": "longitude",
+                      "type": "lakehouse_tables.column",
+                      "data_type": "float",
+                      "description": null,
+                      "children": []
+                    },
+                    {
+                      "id": "0e601a57-3d26-461a-8fb2-c5395488ce66",
+                      "is_selected": true,
+                      "display_name": "year",
+                      "type": "lakehouse_tables.column",
+                      "data_type": "int",
+                      "description": null,
+                      "children": []
+                    },
+                    {
+                      "id": "f43eb843-d890-4ead-a18a-a5ba6fbfb6a5",
+                      "is_selected": true,
+                      "display_name": "hiroshima",
+                      "type": "lakehouse_tables.column",
+                      "data_type": "float",
+                      "description": null,
+                      "children": []
+                    },
+                    {
+                      "id": "d18c6686-6b48-43fb-96df-2ef1982d5301",
+                      "is_selected": true,
+                      "display_name": "energy_band",
+                      "type": "lakehouse_tables.column",
+                      "data_type": "varchar",
+                      "description": null,
+                      "children": []
+                    },
+                    {
+                      "id": "71263673-e743-4fe1-b7e7-0f06ec1b5b30",
+                      "is_selected": true,
+                      "display_name": "energy_band_order",
+                      "type": "lakehouse_tables.column",
+                      "data_type": "bigint",
+                      "description": null,
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

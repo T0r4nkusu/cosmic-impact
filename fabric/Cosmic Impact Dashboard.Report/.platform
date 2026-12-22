@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Cosmic Impact Dashboard"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "29d9fbb4-a286-89c4-476a-3a8fde7c1dbb"
+  }
+}

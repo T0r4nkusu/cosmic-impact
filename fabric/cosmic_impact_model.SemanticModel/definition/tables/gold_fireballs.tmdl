@@ -1,0 +1,119 @@
+table gold_fireballs
+	lineageTag: f4c4cefb-71a4-424d-bec4-ca2630c09df9
+	sourceLineageTag: [dbo].[gold_fireballs]
+
+	column date
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: f127249a-d134-4d44-adb5-cdafb6693b36
+		sourceLineageTag: date
+		summarizeBy: none
+		sourceColumn: date
+
+		annotation SummarizationSetBy = Automatic
+
+	column radiated_energy
+		dataType: double
+		lineageTag: 413bb793-26bc-4f38-aff4-7f8c8bc14046
+		sourceLineageTag: radiated_energy
+		summarizeBy: sum
+		sourceColumn: radiated_energy
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column impact_energy_kt
+		dataType: double
+		lineageTag: 718ecfd9-bdfb-482f-9944-2b145cf1fd63
+		sourceLineageTag: impact_energy_kt
+		summarizeBy: sum
+		sourceColumn: impact_energy_kt
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column altitude_km
+		dataType: double
+		lineageTag: 20218787-665c-44f5-bcc5-ba8e7318aeb7
+		sourceLineageTag: altitude_km
+		summarizeBy: sum
+		sourceColumn: altitude_km
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column velocity_km_s
+		dataType: double
+		lineageTag: eed25521-40b3-48a3-9b03-7ef76cc8e85c
+		sourceLineageTag: velocity_km_s
+		summarizeBy: sum
+		sourceColumn: velocity_km_s
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column latitude
+		dataType: double
+		lineageTag: 7f1a62b7-0fc6-47e4-a3e0-fcfbf8c53d22
+		sourceLineageTag: latitude
+		summarizeBy: sum
+		sourceColumn: latitude
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column longitude
+		dataType: double
+		lineageTag: 4eb36592-fd1c-4c95-8a6f-e6549c02ab94
+		sourceLineageTag: longitude
+		summarizeBy: sum
+		sourceColumn: longitude
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column year
+		dataType: int64
+		formatString: 0
+		lineageTag: ef0aa742-42e1-4f6b-acd0-723179b76470
+		sourceLineageTag: year
+		summarizeBy: sum
+		sourceColumn: year
+
+		annotation SummarizationSetBy = Automatic
+
+	column hiroshima
+		dataType: double
+		lineageTag: 22fcfa6a-f0fe-4f36-8b61-689c0baa5300
+		sourceLineageTag: hiroshima
+		summarizeBy: sum
+		sourceColumn: hiroshima
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column energy_band
+		dataType: string
+		lineageTag: 3fc6295c-4ea5-4151-a319-4c066cc2a0b2
+		sourceLineageTag: energy_band
+		summarizeBy: none
+		sourceColumn: energy_band
+
+		annotation SummarizationSetBy = Automatic
+
+	partition gold_fireballs = entity
+		mode: directLake
+		source
+			entityName: gold_fireballs
+			schemaName: dbo
+			expressionSource: 'DirectLake - CosmicImpact_Lakehouse'
+

@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "cosmic_impact_model"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "45f990d6-8079-8711-4334-db984dbb2179"
+  }
+}

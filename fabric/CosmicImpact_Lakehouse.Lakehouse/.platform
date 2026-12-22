@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Lakehouse",
+    "displayName": "CosmicImpact_Lakehouse"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "442c10e9-f585-8f4f-4be7-d704114e48ff"
+  }
+}

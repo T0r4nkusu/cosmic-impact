@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Notebook",
+    "displayName": "NASA_Ingestion"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "22adee0e-4ea4-b9f4-492b-2b2a53736bc8"
+  }
+}

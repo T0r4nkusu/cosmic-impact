@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "DataAgent",
+    "displayName": "The Cosmic Gatherer"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "b4fcccfd-8986-bbb8-4934-e36be107af70"
+  }
+}

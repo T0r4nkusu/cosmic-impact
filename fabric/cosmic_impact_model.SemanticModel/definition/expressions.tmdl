@@ -1,0 +1,11 @@
+expression 'DirectLake - CosmicImpact_Lakehouse' =
+		let
+		    Source = AzureStorage.DataLake("https://onelake.dfs.fabric.microsoft.com/73048386-d319-438d-b0c5-48008c306540/114e48ff-d704-4be7-8f4f-f585442c10e9", [HierarchicalNavigation=true])
+		in
+		    Source
+	lineageTag: cf877866-35c1-4e44-8307-974289e351e6
+
+	annotation PBI_IncludeFutureArtifacts = False
+
+	annotation PBI_RemovedChildren = [{"remoteItemId":{"analysisServicesObject":{"sourceName":null,"sourceLineageTag":"[dbo].[silver_fireballs]"}},"objectType":"Table"}]
+

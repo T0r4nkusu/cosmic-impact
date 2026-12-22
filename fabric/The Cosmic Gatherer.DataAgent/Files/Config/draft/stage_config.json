@@ -1,0 +1,4 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/dataAgent/definition/stageConfiguration/1.0.0/schema.json",
+  "aiInstructions": "Answer questions about NASA fireball events using gold_fireballs. impact_energy_kt is the estimated impact energy in kilotons. radiated_energy is in units of 10^10 joules. hiroshima is impact energy compared with the 15 kt Hiroshima bomb (1.0 = one Hiroshima). latitude: north is positive, south is negative. longitude: east is positive, west is negative. energy_band groups events as Under 1 kt, 1–10 kt or Over 10 kt. Always include dates and units in answers."
+}

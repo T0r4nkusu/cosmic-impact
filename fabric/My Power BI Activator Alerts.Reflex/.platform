@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Reflex",
+    "displayName": "My Power BI Activator Alerts",
+    "description": "Reflex Trigger"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "1f41ad18-1032-a6dc-4a20-1b3b224ee40e"
+  }
+}
